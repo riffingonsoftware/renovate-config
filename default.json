@@ -5,7 +5,8 @@
   ],
   "minimumReleaseAge": "7 days",
   "automerge": true,
-  "automergeType": "branch",
+  "automergeType": "pr",
+  "platformAutomerge": false,
   "lockFileMaintenance": {
     "enabled": true
   }
